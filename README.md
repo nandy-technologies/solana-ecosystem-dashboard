@@ -4,7 +4,7 @@ Zero-API-key, fully automated report on the current state of the Solana ecosyste
 Built with Python **stdlib only** — Solana public RPC + DeFiLlama + CoinGecko.
 No accounts, no keys, no dependencies.
 
-**Live demo:** https://solana-dashboard.nandytech.net (hosted) · or run locally (below)
+**Live demo:** https://blink-guests-book-expansys.trycloudflare.com/dashboard.html (hosted) · or run locally (below)
 
 ---
 
