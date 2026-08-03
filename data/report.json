@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-08-03T17:58:44Z",
+  "network": {
+    "health": "ok",
+    "slot": 437017532,
+    "block_time_utc": "2026-08-03T17:58:31+00:00",
+    "epoch": 1011,
+    "slot_index": 265534,
+    "slots_in_epoch": 432000,
+    "transaction_count": 534789215985,
+    "tps": 3935.06,
+    "tps_samples": [
+      3558.6,
+      4160.6,
+      4139.533333333334,
+      3881.516666666667
+    ],
+    "validators_active": 690,
+    "validators_delinquent": 13,
+    "delinquency_pct": 1.85,
+    "active_stake_sol": 432068926.0,
+    "top_validators": [
+      {
+        "node": "Fd7btgySsrju",
+        "stake_sol": 16803593.0,
+        "commission": 7
+      },
+      {
+        "node": "HEL1USMZKAL2",
+        "stake_sol": 16025294.0,
+        "commission": 0
+      },
+      {
+        "node": "JUPiTERrZqgf",
+        "stake_sol": 12539698.0,
+        "commission": 5
+      },
+      {
+        "node": "DRpbCBMxVnDK",
+        "stake_sol": 12256190.0,
+        "commission": 0
+      },
+      {
+        "node": "q9XWcZ7T1wP4",
+        "stake_sol": 9151490.0,
+        "commission": 7
+      }
+    ],
+    "supply_total_sol": 631503021.0,
+    "supply_circulating_sol": 581192768.0
+  },
+  "economy": {
+    "tvl_usd": 4756712136.0,
+    "tvl_change_24h": 1.17,
+    "dex_volume_24h_usd": 1456421852.0,
+    "stablecoin_supply_usd": 16290709338.0,
+    "sol_price_usd": 73.6
+  }
+}
